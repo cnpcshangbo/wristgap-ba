@@ -1,0 +1,10 @@
+# Versions used for the results in results/ (Python 3.12)
+numpy==2.2.6
+scipy==1.18.1
+numba==0.68.1
+opencv-python==5.1.0.95
+pandas==2.3.3
+pyarrow==26.0.1
+PyYAML==6.0.4
+av==15.1.0
+matplotlib==3.11.2

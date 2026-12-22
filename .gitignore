@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.nbi
+*.nbc
+/data/
+/runs/
+/tables/
+/figures/
+*.bag
+*.npz
+*.npy
+*.pkl
+*.mp4
+.venv/

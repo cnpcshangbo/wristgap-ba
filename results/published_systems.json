@@ -1,0 +1,35 @@
+{
+ "note": "Holdout, average of four episode-hand streams (mm). Measured with external systems built from source; not recomputed by this repository.",
+ "rows": [
+  {
+   "system": "Ours, earlier sealed run",
+   "mean": "9.658",
+   "coverage": "100"
+  },
+  {
+   "system": "IMU only",
+   "mean": "56.8",
+   "coverage": "100"
+  },
+  {
+   "system": "Linear interpolation",
+   "mean": "93.8",
+   "coverage": "100"
+  },
+  {
+   "system": "COLMAP, registered to known poses",
+   "mean": "60.4",
+   "coverage": "80.8"
+  },
+  {
+   "system": "Basalt, monocular-inertial",
+   "mean": "70.4",
+   "coverage": "100"
+  },
+  {
+   "system": "ORB-SLAM3, monocular",
+   "mean": "77.4",
+   "coverage": "100"
+  }
+ ]
+}
